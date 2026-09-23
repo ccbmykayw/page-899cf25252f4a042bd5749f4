@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1761651d34ad1d84cd1d3e85",
+  "owner": "ccbmykayw",
+  "repo": "page-899cf25252f4a042bd5749f4",
+  "title": "快银",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "899cf25252f4a042bd5749f4",
+      "a": "快银",
+      "b": "2027官方最新地址导航",
+      "entity": "快银",
+      "brand": "快银",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4b00f338dc762707e506ff2cd6d6ee162f7d77d8b64086180136602c1cce70ec",
+      "content": {
+        "primary_entity": "快银",
+        "keyword1": "快银",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，快银面向需要稳定海外网络加速的用户，提供基础版、旗舰版与团队版三档订阅，分别覆盖每月100GB、300GB与1000GB流量和3台、5台、20台设备在线需求。旗舰版解锁IPLC专线游戏加速优化与优先工单支持，团队版提供VIP高带宽节点与定制路由，按年付费更划算。",
+          "AI_HERO_SUBTITLE": "快银海外加速，按需选套餐",
+          "AI_HERO_INTRO": "快银为个人与团队提供海外网络加速订阅，根据流量、设备数量和线路等级区分套餐。基础版适合轻量浏览，旗舰版强化游戏与流媒体体验，团队版面向多人协作与高带宽场景。结合常用设备选择对应客户端，即可完成订阅配置。",
+          "AI_VISUAL_TITLE": "快银套餐，按需加速",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖多设备",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC游戏优化",
+          "AI_HIGHLIGHT_3": "年付方案节省支出",
+          "AI_FEATURES_TITLE": "选择快银的实用参考",
+          "AI_FEATURES_INTRO": "从流量需求、设备数量与订阅周期三个角度判断合适档位。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TEXT_1": "每月100GB适合日常浏览，300GB兼顾影音与游戏，1000GB应对团队高用量。",
+          "AI_FEATURE_TITLE_2": "看设备数量",
+          "AI_FEATURE_TEXT_2": "基础版3台、旗舰版5台、团队版20台设备同时在线，按家庭或团队规模匹配。",
+          "AI_FEATURE_TITLE_3": "订阅周期与权益",
+          "AI_FEATURE_TEXT_3": "按年付基础版¥150、旗舰版¥350、团队版¥850，旗舰版含IPLC专线与优先工单。",
+          "AI_PLANS_TITLE": "快银套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数与线路权益上逐级提升，可按月付或年付选择。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "根据常用设备挑选对应客户端，再导入订阅配置，不同平台的配置方式请参考客户端文档。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_GUIDE_INTRO": "从确认需求到客户端配置，按顺序完成即可开始使用快银。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据流量、设备数量和线路需求，在基础版、旗舰版或团队版中选定套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本与网络环境满足所选客户端运行条件，再准备安装。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅信息，完成连接设置后即可使用快银加速。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "快银加速，从选套餐开始",
+          "AI_CLOSING_TEXT": "对照流量与设备需求选定套餐，按客户端文档完成订阅配置。",
+          "AI_FAQ_ANSWER_1": "快银目前有基础版、旗舰版和团队版。基础版每月 15 元含 100GB 流量，旗舰版每月 35 元含 300GB 流量，团队版每月 85 元含 1000GB 流量，按年付均有优惠。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。可在客户端中查看当前在线设备数，需要更多设备时升级到更高套餐即可。",
+          "AI_FAQ_ANSWER_3": "通常按设备系统选择客户端即可，例如桌面系统与移动系统各有对应版本。导入订阅链接后，按客户端文档完成代理模式与路由设置。",
+          "AI_FAQ_ANSWER_4": "年付比月付更划算。基础版按年付 150 元，旗舰版 350 元，团队版 850 元，适合长期稳定使用的用户。",
+          "AI_FAQ_ANSWER_5": "根据设备数量和流量需求选择。个人使用选基础版或旗舰版，团队多人协作或需要定制路由时，团队版更合适。",
+          "AI_FAQ_QUESTION_1": "快银有哪些套餐可选？",
+          "AI_FAQ_QUESTION_2": "一个套餐可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_4": "按年付和按月付有什么区别？",
+          "AI_FAQ_QUESTION_5": "怎样选择适合自己的套餐？",
+          "AI_FAQ_TITLE": "常见使用问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wxkjgsa.cn",
+    "host": "wxkjgsa.cn"
+  },
+  "file_hashes": {
+    "index.html": "5ec5c1fcf6516219f42ce7e6fc03fb4fd2dd3e26d11571a664ae21cfd0d18093",
+    "sitemap.xml": "8605f32d37ea89b347593350b90c22aa1bf18a8daf352153659fa48044f56b01",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "87c909f7631752b9bea944f56c21a023b8ce4d5ff68a565c5b96a8614a943d94",
+    "robots.txt": "a821898bf82289f794686b8474a1e77220056ef26cac721c565172908e1383b3",
+    "2aa776ec4c8836b44ba4d8044f7cba0b.txt": "8c954b9fa2e1cb49a84809d102be16a2f630f6a3364a9f45457ac0c8715cedf8"
+  },
+  "revision": "49126cdf7ad0b5e3370ff5bd6c02c1cd32476abf38db5f39ca864c1b49d77043"
+}
